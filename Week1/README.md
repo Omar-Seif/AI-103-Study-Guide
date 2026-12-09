@@ -22,6 +22,10 @@ Study order: read each Udemy unit file, then its matching Learn module. The Udem
 | [week1-udemy-unit4-responsible-ai-safety.md](Udemy/week1-udemy-unit4-responsible-ai-safety.md) | Unit 4 + Lab 3 (guardrails) | Module 4 |
 | [week1-udemy-unit5-model-selection-llm-vs-slm.md](Udemy/week1-udemy-unit5-model-selection-llm-vs-slm.md) | Unit 5 + Lab 4 (SLM vs LLM) | Module 2 |
 
+## Practice exam
+
+[week1-exam-questions.md](week1-exam-questions.md): 100 questions across all Week 1 content, with a "See Answer" dropdown under each question.
+
 **Legend used in the Udemy files**
 - ⚠️ **Check:** the course conflicts with Learn or the labs, or looks wrong.
 - ➕ **Added:** not from the course files.
